@@ -1,0 +1,4 @@
+comparison,r,p
+Acoustic vs Whisper,0.5202881485559386,0.0
+Acoustic vs XLS-R,0.5461156165048281,0.0
+Whisper vs XLS-R,0.6448542112596906,0.0

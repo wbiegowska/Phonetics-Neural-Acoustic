@@ -1,0 +1,8 @@
+comparison,chi2,p,significant,discordant_b,discordant_c,direction,note,group
+Acoustic vs Whisper,836.8654,0.0,True,971,47,Acoustic better,,all
+Acoustic vs XLS-R,841.8221,0.0,True,976,47,Acoustic better,,all
+Whisper vs XLS-R,0.1185,0.730647,False,70,65,Whisper better,,all
+Acoustic vs Whisper,487.7536,0.0,True,533,15,Acoustic better,,L1-fr
+Acoustic vs XLS-R,475.7604,0.0,True,532,19,Acoustic better,,L1-fr
+Acoustic vs Whisper,348.9894,0.0,True,438,32,Acoustic better,,L2-ru
+Acoustic vs XLS-R,364.8835,0.0,True,444,28,Acoustic better,,L2-ru

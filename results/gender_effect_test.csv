@@ -1,0 +1,2 @@
+test,statistic,p_value,mean_f1_female,mean_f1_male,n_female,n_male
+T-test,2.260535648602634,0.03719748673291078,-0.0006818111294129721,-0.03950309790989475,10,9

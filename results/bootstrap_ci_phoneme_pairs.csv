@@ -1,0 +1,7 @@
+pair,model,obs_distance,ci_lower,ci_upper
+/e/–/ɛ/,Acoustic (Euclidean),0.322751,0.200304,0.478052
+/e/–/ɛ/,Whisper (cosine),0.657183,0.521521,1.017796
+/e/–/ɛ/,XLS-R (cosine),0.456165,0.32552,0.809439
+/y/–/u/,Acoustic (Euclidean),1.780094,1.572288,1.973213
+/y/–/u/,Whisper (cosine),0.926307,0.58927,1.172824
+/y/–/u/,XLS-R (cosine),0.824915,0.458568,1.112753

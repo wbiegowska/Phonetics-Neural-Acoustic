@@ -1,0 +1,15 @@
+Task,Model,ARI
+Front/Back (K=2),Acoustic,0.0168
+Height (K=3),Acoustic,0.3627
+Front/Back (K=2),Whisper,-0.0434
+Height (K=3),Whisper,0.4182
+Front/Back (K=2),XLS-R,0.0197
+Height (K=3),XLS-R,0.4183
+Consonant/Vowel (K=2),Whisper,0.0106
+Consonant/Vowel (K=2),XLS-R,0.7342
+Speaker L1 (K=2),Acoustic,-0.0283
+Speaker Gender (K=2),Acoustic,-0.0283
+Speaker L1 (K=2),Whisper,0.6027
+Speaker Gender (K=2),Whisper,0.2989
+Speaker L1 (K=2),XLS-R,0.2963
+Speaker Gender (K=2),XLS-R,1.0
